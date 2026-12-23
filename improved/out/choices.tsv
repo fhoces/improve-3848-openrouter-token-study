@@ -1,0 +1,10 @@
+choice	options	chosen	why	place in the paper
+data in place of the request records	none; daily counts of the platform's Datasets API	daily counts, from a public package	same platform, prompt plus completion tokens, licence CC BY 4.0, no account needed	pages 2 to 4
+line "other" (models outside the 50 largest of a day)	left out; closed; open	left out, bounds printed	no class can be given	none
+"late 2025"	last four weeks of the window; September to November; highest week	3 to 30 November 2025, mean of weekly shares	the window ends on 30 November 2025	page 5
+first day of the week	Monday; Sunday	Monday	the weeks of Figure 2 are dated on Mondays	pages 5 and 6
+free models	in; out	in	the paper states no exclusion for Figure 1; diagnostics suggest its curve leaves them out, and Figure 2 has them in	none
+eight doubtful models	see out/model_list.tsv	Grok 2, first LFM models, two Mistral API names closed; WizardLM 2 open	reasons in the list; flipping all eight changes nothing in November 2025	page 4
+models under a cover name	closed; open	closed	no public weights while they were served	page 4
+TNG models (merges of DeepSeek models by a German firm)	China; rest of the world	rest of the world	the paper goes by the developer's place	page 4
+4 percent band and "one-third"	band; round to 33 percent; nearest simple fraction	band first, then 33 percent if a wrong variant passes the band	a rule of the project; not needed in the end	page 5

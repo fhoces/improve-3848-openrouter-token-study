@@ -1,0 +1,22 @@
+number	share
+main: mean of the four weeks of 3 to 30 November 2025	0.2284
+bound: other all closed	0.2131
+bound: other all open	0.2804
+reading: September to November 2025	0.2377
+reading: highest week	0.4051
+variant: free models left out	0.2142
+variant: whole window from January 2025	0.2564
+variant: share of models, not tokens	0.4864
+variant: first four weeks of the counts	0.2503
+switch: the eight doubtful models flipped	0.2284
+switch: models under a cover name counted as open	0.2548
+whole window, open China	0.1624
+whole window, open RoW	0.0940
+whole window, closed RoW	0.7428
+whole window, closed China	0.0007
+whole window, open China, other in the total	0.1537
+whole window, open RoW, other in the total	0.0894
+whole window, closed RoW, other in the total	0.7046
+whole window, closed China, other in the total	0.0007
+highest week, open China	0.3300
+share of 'other' in the four weeks	0.0673

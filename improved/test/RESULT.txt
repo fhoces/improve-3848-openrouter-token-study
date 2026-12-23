@@ -1,0 +1,7 @@
+Counts MADE UP, FOR EXECUTION ONLY
+planted share comes back: passed
+bounds: passed
+free models dropped: passed
+first weeks: passed
+switch: passed
+47 full weeks, first 6 January, last 24 November: passed

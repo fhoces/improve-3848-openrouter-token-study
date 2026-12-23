@@ -1,0 +1,7 @@
+plot area 123 1941 139 964
+month ticks, drawn: [138.5, 423.0, 697.0, 981.0, 1263.5, 1552.5, 1836.5] expected: [141.6, 424.5, 698.1, 981.0, 1263.9, 1551.4, 1834.3]
+weeks in the figure 57 read 52 compared 44
+figure, mean of all weeks: China 0.0896 open 0.2147 RoW 0.1252
+figure, last four weeks: open 0.2285; ours 0.2285
+compared weeks: figure China 0.1018 open 0.2107; ours China 0.1585 open 0.2517
+median absolute difference, open 0.0461, China 0.0595; correlation open 0.765, China 0.798

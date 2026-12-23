@@ -1,0 +1,15 @@
+as computed, curve read 0 days later: weeks 44; median abs diff open 0.0462 China 0.0595; correlation open 0.765 China 0.798; means curve 0.2107 ours 0.2517; last four 0.2285 0.2284
+as computed, curve read 7 days later: weeks 43; median abs diff open 0.0400 China 0.0565; correlation open 0.768 China 0.852; means curve 0.2099 ours 0.2543; last four 0.2285 0.2458
+other closed, curve read 0 days later: weeks 44; median abs diff open 0.0350 China 0.0513; correlation open 0.759 China 0.786; means curve 0.2107 ours 0.2385; last four 0.2285 0.2131
+other closed, curve read 7 days later: weeks 43; median abs diff open 0.0325 China 0.0525; correlation open 0.767 China 0.843; means curve 0.2099 ours 0.2410; last four 0.2285 0.2294
+free models left out, curve read 0 days later: weeks 44; median abs diff open 0.0118 China 0.0043; correlation open 0.969 China 0.993; means curve 0.2107 ours 0.1989; last four 0.2285 0.2142
+free models left out, curve read 7 days later: weeks 43; median abs diff open 0.0228 China 0.0109; correlation open 0.836 China 0.942; means curve 0.2099 ours 0.1999; last four 0.2285 0.2068
+free left out, other closed, curve read 0 days later: weeks 44; median abs diff open 0.0219 China 0.0052; correlation open 0.960 China 0.993; means curve 0.2107 ours 0.1873; last four 0.2285 0.1980
+free left out, other closed, curve read 7 days later: weeks 43; median abs diff open 0.0275 China 0.0123; correlation open 0.828 China 0.940; means curve 0.2099 ours 0.1884; last four 0.2285 0.1921
+every unknown counted as open, four weeks of November: 0.3049
+free left out, other open, four weeks of November: 0.2733
+weeks at or above 32.0 percent: 2025-07-14, 2025-07-21, 2025-07-28, 2025-08-04, 2025-08-11, 2025-08-18, 2025-08-25
+Chinese open-weight, printed 0.130: ours with 9 early weeks at the curve's mean, 'other' in the total: 0.1328
+Chinese open-weight, printed 0.130: ours with 9 early weeks at the curve's mean, 'other' left out: 0.1401
+other open-weight, printed 0.137: ours with 9 early weeks at the curve's mean, 'other' in the total: 0.1077
+other open-weight, printed 0.137: ours with 9 early weeks at the curve's mean, 'other' left out: 0.1116

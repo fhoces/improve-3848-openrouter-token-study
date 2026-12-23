@@ -1,0 +1,13 @@
+file	address	date	sha256	licence	use
+zenodo-25441761/pkg.zip	https://doi.org/10.5281/zenodo.25441761 (perishable_intelligence_replication.zip)	2026-12-23	57b527d4ba90027abf0a5b29d5f908a4e37f8578a055922d19c281066b5253be	CC BY 4.0	only data/openrouter/rankings_daily_2025-01-01_2025-12-31.json is used
+zenodo-25441761/rankings_daily_2025.json	inside the package above	2026-12-23	a6480111b4086182abe2c16dee75a0db57e08fd5b3c3fe35c79a02445158d1a8	CC BY 4.0; Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-26	the counts
+figshare-35234470/pkg.zip	https://doi.org/10.6084/m9.figshare.35234470 (Metered_Openness_Replication_v1.zip)	2026-12-23	b48842ce488c98db4e150630c6aa079ced1576e55e6beaba3bb3cacfa3a92394	the item names no licence; its text gives CC BY 4.0 for the platform's counts	raw counts and platform catalogue only
+figshare-35234470/daily_pre.csv	inside the package above	2026-12-23	69c1cbdda8ad1e4427f36e16278b96165dcea45bd41d70a7e6853a3793cd8d0e	CC BY 4.0; Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-04	second copy of the counts, for comparison
+figshare-35234470/catalog.json	inside the package above	2026-12-23	6010db0cafabb40c1a7beb0a08e9b17c2fd2f5f037ac6a143f4d3512eea6359b	as the package	the platform's own weights addresses, for a check of the model list
+zenodo-24582359/pkg.zip	https://doi.org/10.5281/zenodo.24582359	2026-12-23	5462bdb38c84a3c4eac72e4a70f843cb73767a6a1b96cd3717302393f8ec1296	CC BY 4.0	opened, not used: about a third of the tokens
+robots.txt	https://openrouter.ai/robots.txt	2026-12-23	ff6dec53b33d3805dcf18de164adf50ff485d1454a0a6fee3b7e1f8a66cf9ca6	n/a	read before any other page
+terms.html	https://openrouter.ai/terms (last updated 31 August 2026)	2026-12-23	321a48aa0ca3a0d157319c435f83e65e6c0e078c94e1387d1c2fe552dd57e906	n/a	read; forbids scripts that copy information on the site
+cdx-rankings.txt	index of the Internet Archive for openrouter.ai/rankings	2026-12-23	5a32e3a4a680671ff5d35d61e8e963b91b6a321d9d727434ed52c21711ac2513	n/a	dates of copies only; no copy opened
+fig1.png	Figure 1, image in the PDF of arXiv 2601.10088v1, page 5	2026-12-23	21ba856821fc6a59fcfd83e7ee5183467ef920a455129e1f08abad88fc7556e8	arXiv nonexclusive distribution licence	curve read by 03_figure1.py
+fig2.png	Figure 2, image in the PDF of arXiv 2601.10088v1, page 6	2026-12-23	6e5cff8653c540d5c6f1cdbcd54c5452e0f3f4234be85bc9728d71b5fad01920	arXiv nonexclusive distribution licence	bars read by 05_figure2.py
+hf/*.json	https://huggingface.co/api/models?author=<organisation>	2026-12-23	n/a	n/a	lists of public repositories, by 00_hf_lists.py

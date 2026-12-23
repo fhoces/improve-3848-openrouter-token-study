@@ -1,0 +1,13 @@
+one pixel is 0.0081 trillion tokens
+weeks compared 47 ; weekly total, difference: median 0.24 percent, largest 4.40; the two weeks with a missing day: 12.5, 14.1
+open-weight share, difference: median 1.02 points, largest 2.49, correlation 0.987
+weeks in which the figure's share lies between our two bounds (a pixel allowed): 47 of 47
+last four weeks: figure 2 0.2309, ours 0.2285, bounds 0.2131 and 0.2804
+September to November: figure 2 0.2468, ours 0.2377
+weeks at or above one-third in figure 2: 2025-07-14, 2025-07-21, 2025-07-28, 2025-08-04, 2025-08-11, 2025-08-18, 2025-08-25 ; highest 0.420; highest Chinese share 0.298
+mean of the 56 full weeks: Chinese 0.135, other open-weight 0.123
+tokens of 'other', 1 January to 30 November 2025: 5.7 percent of all
+GLM 4.6: 0.89 trillion, rank 10 of the open-weight models; Z.AI 2.02 with it, 1.14 without it
+GLM 4.6 open: share of 'other' that would have to be open-weight to give figure 2, October and November: 0.17 to 0.40; our main number would be 0.2284
+GLM 4.6 closed: share of 'other' that would have to be open-weight to give figure 2, October and November: 0.46 to 0.62; our main number would be 0.2099
+the same for August and September, before GLM 4.6: 0.55 to 0.63

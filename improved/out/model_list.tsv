@@ -1,0 +1,214 @@
+model	weights	origin	doubtful	repository	repository_created	source
+alibaba/tongyi-deepresearch-30b-a3b	open	China	no	Alibaba-NLP/Tongyi-DeepResearch-30B-A3B	2025-09-16	https://huggingface.co/Alibaba-NLP/Tongyi-DeepResearch-30B-A3B
+amazon/nova-lite-v1	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+amazon/nova-micro-v1	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+amazon/nova-pro-v1	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthracite-org/magnum-v4-72b	open	RoW	no	anthracite-org/magnum-v4-72b	2024-09-20	https://huggingface.co/anthracite-org/magnum-v4-72b
+anthropic/claude-3-5-haiku	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3-5-haiku-20241022	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3-7-sonnet-20250219	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3-haiku	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3-opus	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3-sonnet	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3.5-sonnet	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-3.5-sonnet-20240620	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4-opus-20250522	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4-sonnet-20250522	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4.1-opus-20250805	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4.5-haiku-20251001	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4.5-opus-20251124	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+anthropic/claude-4.5-sonnet-20250929	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+cognitivecomputations/dolphin-mixtral-8x22b	open	RoW	no	dphn/dolphin-2.9.2-mixtral-8x22b	2024-05-28	https://huggingface.co/dphn/dolphin-2.9.2-mixtral-8x22b
+cohere/command-r	open	RoW	no	CohereLabs/c4ai-command-r-v01	2024-03-11	https://huggingface.co/CohereLabs/c4ai-command-r-v01
+cohere/command-r-08-2024	open	RoW	no	CohereLabs/c4ai-command-r-08-2024	2024-08-19	https://huggingface.co/CohereLabs/c4ai-command-r-08-2024
+cohere/command-r-plus-08-2024	open	RoW	no	CohereLabs/c4ai-command-r-plus-08-2024	2024-08-21	https://huggingface.co/CohereLabs/c4ai-command-r-plus-08-2024
+cohere/command-r7b-12-2024	open	RoW	no	CohereLabs/c4ai-command-r7b-12-2024	2024-12-11	https://huggingface.co/CohereLabs/c4ai-command-r7b-12-2024
+deepseek/deepseek-chat-v3	open	China	no	deepseek-ai/DeepSeek-V3	2024-12-25	https://huggingface.co/deepseek-ai/DeepSeek-V3
+deepseek/deepseek-chat-v3-0324	open	China	no	deepseek-ai/DeepSeek-V3-0324	2025-03-24	https://huggingface.co/deepseek-ai/DeepSeek-V3-0324
+deepseek/deepseek-chat-v3.1	open	China	no	deepseek-ai/DeepSeek-V3.1	2025-08-21	https://huggingface.co/deepseek-ai/DeepSeek-V3.1
+deepseek/deepseek-r1	open	China	no	deepseek-ai/DeepSeek-R1	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1
+deepseek/deepseek-r1-0528	open	China	no	deepseek-ai/DeepSeek-R1-0528	2025-05-28	https://huggingface.co/deepseek-ai/DeepSeek-R1-0528
+deepseek/deepseek-r1-0528-qwen3-8b	open	China	no	deepseek-ai/DeepSeek-R1-0528-Qwen3-8B	2025-05-29	https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B
+deepseek/deepseek-r1-distill-llama-70b	open	China	no	deepseek-ai/DeepSeek-R1-Distill-Llama-70B	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B
+deepseek/deepseek-r1-distill-llama-8b	open	China	no	deepseek-ai/DeepSeek-R1-Distill-Llama-8B	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+deepseek/deepseek-r1-distill-qwen-14b	open	China	no	deepseek-ai/DeepSeek-R1-Distill-Qwen-14B	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B
+deepseek/deepseek-r1-distill-qwen-32b	open	China	no	deepseek-ai/DeepSeek-R1-Distill-Qwen-32B	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
+deepseek/deepseek-r1-zero	open	China	no	deepseek-ai/DeepSeek-R1-Zero	2025-01-20	https://huggingface.co/deepseek-ai/DeepSeek-R1-Zero
+deepseek/deepseek-v3-base	open	China	no	deepseek-ai/DeepSeek-V3-Base	2024-12-25	https://huggingface.co/deepseek-ai/DeepSeek-V3-Base
+deepseek/deepseek-v3.1-terminus	open	China	no	deepseek-ai/DeepSeek-V3.1-Terminus	2025-09-22	https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus
+deepseek/deepseek-v3.2-exp	open	China	no	deepseek-ai/DeepSeek-V3.2-Exp	2025-09-29	https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp
+google/gemini-2.0-flash-001	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-flash-exp	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-flash-lite-001	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-flash-lite-preview-02-05	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-flash-thinking-exp-01-21	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-flash-thinking-exp-1219	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.0-pro-exp-02-05	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-image-preview	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-lite	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-lite-preview-06-17	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-lite-preview-09-2025	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-preview-04-17	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-preview-05-20	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-flash-preview-09-2025	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-pro	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-pro-exp-03-25	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-pro-preview-03-25	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-2.5-pro-preview-06-05	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-3-pro-preview-20251117	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-exp-1206	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-flash-1.5	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-flash-1.5-8b	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-flash-1.5-exp	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-pro-1.5	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemini-pro-1.5-exp	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+google/gemma-2-27b-it	open	RoW	no	google/gemma-2-27b-it	2024-06-24	https://huggingface.co/google/gemma-2-27b-it
+google/gemma-2-9b-it	open	RoW	no	google/gemma-2-9b-it	2024-06-24	https://huggingface.co/google/gemma-2-9b-it
+google/gemma-3-12b-it	open	RoW	no	google/gemma-3-12b-it	2025-03-01	https://huggingface.co/google/gemma-3-12b-it
+google/gemma-3-27b-it	open	RoW	no	google/gemma-3-27b-it	2025-03-01	https://huggingface.co/google/gemma-3-27b-it
+google/gemma-3-4b-it	open	RoW	no	google/gemma-3-4b-it	2025-02-20	https://huggingface.co/google/gemma-3-4b-it
+google/gemma-3n-e4b-it	open	RoW	no	google/gemma-3n-E4B-it	2025-06-03	https://huggingface.co/google/gemma-3n-E4B-it
+google/learnlm-1.5-pro-experimental	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+gryphe/mythomax-l2-13b	open	RoW	no	Gryphe/MythoMax-L2-13b	2023-08-10	https://huggingface.co/Gryphe/MythoMax-L2-13b
+infermatic/mn-inferor-12b	open	RoW	no	Infermatic/MN-12B-Inferor-v0.0	2024-11-07	https://huggingface.co/Infermatic/MN-12B-Inferor-v0.0
+intfloat/multilingual-e5-large-20251117	open	RoW	no	intfloat/multilingual-e5-large	2023-06-30	https://huggingface.co/intfloat/multilingual-e5-large
+kwaipilot/kat-coder-pro-v1	closed	China	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+liquid/lfm-3b	closed	RoW	yes			first-generation LFM: no repository of that name in LiquidAI
+liquid/lfm-40b	closed	RoW	yes			first-generation LFM: no repository of that name in LiquidAI
+liquid/lfm-7b	closed	RoW	yes			first-generation LFM: no repository of that name in LiquidAI
+meta-llama/llama-3-70b-instruct	open	RoW	no	meta-llama/Meta-Llama-3-70B-Instruct	2024-04-17	https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct
+meta-llama/llama-3-8b-instruct	open	RoW	no	meta-llama/Meta-Llama-3-8B-Instruct	2024-04-17	https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
+meta-llama/llama-3.1-405b-instruct	open	RoW	no	meta-llama/Llama-3.1-405B-Instruct	2024-07-16	https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct
+meta-llama/llama-3.1-70b-instruct	open	RoW	no	meta-llama/Llama-3.1-70B-Instruct	2024-07-16	https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct
+meta-llama/llama-3.1-8b-instruct	open	RoW	no	meta-llama/Llama-3.1-8B-Instruct	2024-07-18	https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+meta-llama/llama-3.2-11b-vision-instruct	open	RoW	no	meta-llama/Llama-3.2-11B-Vision-Instruct	2024-09-18	https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct
+meta-llama/llama-3.2-1b-instruct	open	RoW	no	meta-llama/Llama-3.2-1B-Instruct	2024-09-18	https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct
+meta-llama/llama-3.2-3b-instruct	open	RoW	no	meta-llama/Llama-3.2-3B-Instruct	2024-09-18	https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct
+meta-llama/llama-3.3-70b-instruct	open	RoW	no	meta-llama/Llama-3.3-70B-Instruct	2024-11-26	https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+meta-llama/llama-4-maverick-17b-128e-instruct	open	RoW	no	meta-llama/Llama-4-Maverick-17B-128E-Instruct	2025-04-01	https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct
+meta-llama/llama-4-scout-17b-16e-instruct	open	RoW	no	meta-llama/Llama-4-Scout-17B-16E-Instruct	2025-04-02	https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+meta-llama/llama-guard-3-8b	open	RoW	no	meta-llama/Llama-Guard-3-8B	2024-07-22	https://huggingface.co/meta-llama/Llama-Guard-3-8B
+microsoft/mai-ds-r1	open	RoW	no	microsoft/MAI-DS-R1	2025-04-16	https://huggingface.co/microsoft/MAI-DS-R1
+microsoft/phi-4	open	RoW	no	microsoft/phi-4	2024-12-11	https://huggingface.co/microsoft/phi-4
+microsoft/wizardlm-2-7b	open	RoW	yes			weights posted in April 2024 and withdrawn by the maker; copies are public
+microsoft/wizardlm-2-8x22b	open	RoW	yes	alpindale/WizardLM-2-8x22B	2024-04-16	weights posted in April 2024 and withdrawn by the maker; a public copy is alpindale/WizardLM-2-8x22B
+minimax/minimax-01	open	China	no	MiniMaxAI/MiniMax-Text-01	2025-01-12	https://huggingface.co/MiniMaxAI/MiniMax-Text-01
+minimax/minimax-m2	open	China	no	MiniMaxAI/MiniMax-M2	2025-10-22	https://huggingface.co/MiniMaxAI/MiniMax-M2
+mistralai/codestral-2501	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+mistralai/codestral-2508	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+mistralai/devstral-small-2505	open	RoW	no	mistralai/Devstral-Small-2505	2025-05-12	https://huggingface.co/mistralai/Devstral-Small-2505
+mistralai/devstral-small-2507	open	RoW	no	mistralai/Devstral-Small-2507	2025-07-04	https://huggingface.co/mistralai/Devstral-Small-2507
+mistralai/ministral-3b	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API (only the 8B Ministral of 2410 is there)
+mistralai/ministral-8b	open	RoW	no	mistralai/Ministral-8B-Instruct-2410	2024-10-15	https://huggingface.co/mistralai/Ministral-8B-Instruct-2410
+mistralai/mistral-7b-instruct	open	RoW	no	mistralai/Mistral-7B-Instruct-v0.3	2024-05-22	https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3
+mistralai/mistral-7b-instruct-v0.3	open	RoW	no	mistralai/Mistral-7B-Instruct-v0.3	2024-05-22	https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3
+mistralai/mistral-large-2407	open	RoW	no	mistralai/Mistral-Large-Instruct-2407	2024-07-24	https://huggingface.co/mistralai/Mistral-Large-Instruct-2407
+mistralai/mistral-large-2411	open	RoW	no	mistralai/Mistral-Large-Instruct-2411	2024-11-14	https://huggingface.co/mistralai/Mistral-Large-Instruct-2411
+mistralai/mistral-nemo	open	RoW	no	mistralai/Mistral-Nemo-Instruct-2407	2024-07-17	https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407
+mistralai/mistral-small	closed	RoW	yes			an API alias of the maker; Mistral-Small-Instruct-2409 has public weights
+mistralai/mistral-small-24b-instruct-2501	open	RoW	no	mistralai/Mistral-Small-24B-Instruct-2501	2025-01-28	https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501
+mistralai/mistral-small-3.1-24b-instruct-2503	open	RoW	no	mistralai/Mistral-Small-3.1-24B-Instruct-2503	2025-03-11	https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503
+mistralai/mistral-small-3.2-24b-instruct-2506	open	RoW	no	mistralai/Mistral-Small-3.2-24B-Instruct-2506	2025-06-19	https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506
+mistralai/mistral-tiny	closed	RoW	yes			an API alias of the maker; the model behind it is not named in the counts
+mistralai/mixtral-8x22b-instruct	open	RoW	no	mistralai/Mixtral-8x22B-Instruct-v0.1	2024-04-16	https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1
+mistralai/mixtral-8x7b-instruct	open	RoW	no	mistralai/Mixtral-8x7B-Instruct-v0.1	2023-12-10	https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1
+moonshotai/kimi-k2	open	China	no	moonshotai/Kimi-K2-Instruct	2025-07-11	https://huggingface.co/moonshotai/Kimi-K2-Instruct
+moonshotai/kimi-k2-0905	open	China	no	moonshotai/Kimi-K2-Instruct-0905	2025-09-03	https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905
+moonshotai/kimi-k2-thinking-20251106	open	China	no	moonshotai/Kimi-K2-Thinking	2025-11-04	https://huggingface.co/moonshotai/Kimi-K2-Thinking
+neversleep/llama-3-lumimaid-8b	open	RoW	no	NeverSleep/Llama-3-Lumimaid-8B-v0.1	2024-04-30	https://huggingface.co/NeverSleep/Llama-3-Lumimaid-8B-v0.1
+nousresearch/hermes-2-pro-llama-3-8b	open	RoW	no	NousResearch/Hermes-2-Pro-Llama-3-8B	2024-04-30	https://huggingface.co/NousResearch/Hermes-2-Pro-Llama-3-8B
+nousresearch/hermes-3-llama-3.1-405b	open	RoW	no	NousResearch/Hermes-3-Llama-3.1-405B	2024-08-13	https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B
+nousresearch/hermes-3-llama-3.1-70b	open	RoW	no	NousResearch/Hermes-3-Llama-3.1-70B	2024-07-29	https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B
+nvidia/llama-3.1-nemotron-70b-instruct	open	RoW	no	nvidia/Llama-3.1-Nemotron-70B-Instruct-HF	2024-10-12	https://huggingface.co/nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
+nvidia/nemotron-nano-12b-v2-vl	open	RoW	no	nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16	2025-10-21	https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16
+openai/chatgpt-4o-latest	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/codex-mini	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-3.5-turbo	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4.1-2025-04-14	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4.1-mini-2025-04-14	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4.1-nano-2025-04-14	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4o	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4o-2024-08-06	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4o-2024-11-20	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4o-mini	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-4o-mini-2024-07-18	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5-2025-08-07	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5-chat-2025-08-07	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5-codex	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5-mini-2025-08-07	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5-nano-2025-08-07	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5.1-20251113	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-5.1-codex-20251113	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/gpt-oss-120b	open	RoW	no	openai/gpt-oss-120b	2025-08-04	https://huggingface.co/openai/gpt-oss-120b
+openai/gpt-oss-20b	open	RoW	no	openai/gpt-oss-20b	2025-08-04	https://huggingface.co/openai/gpt-oss-20b
+openai/gpt-oss-safeguard-20b	open	RoW	no	openai/gpt-oss-safeguard-20b	2025-09-18	https://huggingface.co/openai/gpt-oss-safeguard-20b
+openai/o1-2024-12-17	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o1-mini	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o1-preview	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o3-2025-04-16	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o3-mini-2025-01-31	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o3-mini-high-2025-01-31	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o4-mini-2025-04-16	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openai/o4-mini-high-2025-04-16	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+openchat/openchat-7b	open	RoW	no	openchat/openchat-3.5-0106	2024-01-07	https://huggingface.co/openchat/openchat-3.5-0106
+openrouter/andromeda-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/bert-nebulon-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/cypher-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/horizon-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/horizon-beta	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/optimus-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/polaris-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/quasar-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/sherlock-dash-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/sherlock-think-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/sonoma-dusk-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+openrouter/sonoma-sky-alpha	closed	RoW	no			unreleased model under a cover name: no public weights while it was served
+qwen/qwen-2-vl-72b-instruct	open	China	no	Qwen/Qwen2-VL-72B-Instruct	2024-09-17	https://huggingface.co/Qwen/Qwen2-VL-72B-Instruct
+qwen/qwen-2-vl-7b-instruct	open	China	no	Qwen/Qwen2-VL-7B-Instruct	2024-08-28	https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct
+qwen/qwen-2.5-72b-instruct	open	China	no	Qwen/Qwen2.5-72B-Instruct	2024-09-16	https://huggingface.co/Qwen/Qwen2.5-72B-Instruct
+qwen/qwen-2.5-7b-instruct	open	China	no	Qwen/Qwen2.5-7B-Instruct	2024-09-16	https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+qwen/qwen-2.5-coder-32b-instruct	open	China	no	Qwen/Qwen2.5-Coder-32B-Instruct	2024-11-06	https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct
+qwen/qwen-max-2025-01-25	closed	China	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+qwen/qwen-plus-2025-01-25	closed	China	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+qwen/qwen-turbo-2024-11-01	closed	China	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+qwen/qwen2.5-32b-instruct	open	China	no	Qwen/Qwen2.5-32B-Instruct	2024-09-17	https://huggingface.co/Qwen/Qwen2.5-32B-Instruct
+qwen/qwen2.5-vl-32b-instruct	open	China	no	Qwen/Qwen2.5-VL-32B-Instruct	2025-03-21	https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct
+qwen/qwen2.5-vl-72b-instruct	open	China	no	Qwen/Qwen2.5-VL-72B-Instruct	2025-01-27	https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct
+qwen/qwen3-14b-04-28	open	China	no	Qwen/Qwen3-14B	2025-04-27	https://huggingface.co/Qwen/Qwen3-14B
+qwen/qwen3-235b-a22b-04-28	open	China	no	Qwen/Qwen3-235B-A22B	2025-04-27	https://huggingface.co/Qwen/Qwen3-235B-A22B
+qwen/qwen3-235b-a22b-07-25	open	China	no	Qwen/Qwen3-235B-A22B-Instruct-2507	2025-07-21	https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507
+qwen/qwen3-235b-a22b-thinking-2507	open	China	no	Qwen/Qwen3-235B-A22B-Thinking-2507	2025-07-25	https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507
+qwen/qwen3-30b-a3b-04-28	open	China	no	Qwen/Qwen3-30B-A3B	2025-04-27	https://huggingface.co/Qwen/Qwen3-30B-A3B
+qwen/qwen3-30b-a3b-instruct-2507	open	China	no	Qwen/Qwen3-30B-A3B-Instruct-2507	2025-07-28	https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507
+qwen/qwen3-32b-04-28	open	China	no	Qwen/Qwen3-32B	2025-04-27	https://huggingface.co/Qwen/Qwen3-32B
+qwen/qwen3-8b-04-28	open	China	no	Qwen/Qwen3-8B	2025-04-27	https://huggingface.co/Qwen/Qwen3-8B
+qwen/qwen3-coder-30b-a3b-instruct	open	China	no	Qwen/Qwen3-Coder-30B-A3B-Instruct	2025-07-31	https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
+qwen/qwen3-coder-480b-a35b-07-25	open	China	no	Qwen/Qwen3-Coder-480B-A35B-Instruct	2025-07-22	https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct
+qwen/qwen3-coder-plus	closed	China	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+qwen/qwen3-embedding-4b	open	China	no	Qwen/Qwen3-Embedding-4B	2025-06-03	https://huggingface.co/Qwen/Qwen3-Embedding-4B
+qwen/qwen3-embedding-8b	open	China	no	Qwen/Qwen3-Embedding-8B	2025-06-03	https://huggingface.co/Qwen/Qwen3-Embedding-8B
+qwen/qwen3-next-80b-a3b-instruct-2509	open	China	no	Qwen/Qwen3-Next-80B-A3B-Instruct	2025-09-09	https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct
+qwen/qwen3-next-80b-a3b-thinking-2509	open	China	no	Qwen/Qwen3-Next-80B-A3B-Thinking	2025-09-09	https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking
+qwen/qwen3-vl-235b-a22b-instruct	open	China	no	Qwen/Qwen3-VL-235B-A22B-Instruct	2025-09-22	https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct
+qwen/qwq-32b	open	China	no	Qwen/QwQ-32B	2025-03-05	https://huggingface.co/Qwen/QwQ-32B
+qwen/qwq-32b-preview	open	China	no	Qwen/QwQ-32B-Preview	2024-11-27	https://huggingface.co/Qwen/QwQ-32B-Preview
+sao10k/l3-euryale-70b	open	RoW	no	Sao10K/L3-70B-Euryale-v2.1	2024-06-11	https://huggingface.co/Sao10K/L3-70B-Euryale-v2.1
+sao10k/l3.1-euryale-70b	open	RoW	no	Sao10K/L3.1-70B-Euryale-v2.2	2024-08-12	https://huggingface.co/Sao10K/L3.1-70B-Euryale-v2.2
+sao10k/l3.3-euryale-70b-v2.3	open	RoW	no	Sao10K/L3.3-70B-Euryale-v2.3	2024-12-07	https://huggingface.co/Sao10K/L3.3-70B-Euryale-v2.3
+thedrummer/rocinante-12b	open	RoW	no	TheDrummer/Rocinante-12B-v1.1	2024-08-15	https://huggingface.co/TheDrummer/Rocinante-12B-v1.1
+thedrummer/unslopnemo-12b	open	RoW	no	TheDrummer/UnslopNemo-12B-v4.1	2024-10-23	https://huggingface.co/TheDrummer/UnslopNemo-12B-v4.1
+tngtech/deepseek-r1t-chimera	open	RoW	no	tngtech/DeepSeek-R1T-Chimera	2025-04-26	https://huggingface.co/tngtech/DeepSeek-R1T-Chimera
+tngtech/deepseek-r1t2-chimera	open	RoW	no	tngtech/DeepSeek-TNG-R1T2-Chimera	2025-07-02	https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera
+x-ai/grok-2-1212	closed	RoW	yes			served by API only in its months of use; weights of a Grok 2 posted in August 2025 (xai-org/grok-2)
+x-ai/grok-3-beta	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-3-mini	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-3-mini-beta	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-4-07-09	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-4-fast	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-4.1-fast	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+x-ai/grok-code-fast-1	closed	RoW	no			no public weights in the maker's Hugging Face organisation (list of 2026-12-23); served by the maker's own API
+z-ai/glm-4.5	open	China	no	zai-org/GLM-4.5	2025-07-20	https://huggingface.co/zai-org/GLM-4.5
+z-ai/glm-4.5-air	open	China	no	zai-org/GLM-4.5-Air	2025-07-20	https://huggingface.co/zai-org/GLM-4.5-Air
+z-ai/glm-4.5v	open	China	no	zai-org/GLM-4.5V	2025-08-10	https://huggingface.co/zai-org/GLM-4.5V
+z-ai/glm-4.6	open	China	no	zai-org/GLM-4.6	2025-09-29	https://huggingface.co/zai-org/GLM-4.6

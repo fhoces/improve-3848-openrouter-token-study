@@ -1,0 +1,53 @@
+Checks of 23 December 2026. Rule and model list frozen at 08:19:43, first share computed at 08:20:09.
+
+MAIN NUMBER
+Open-weight share of tokens, mean of the four weeks of 3 to 30 November 2025: 22.8 percent. Printed: about one-third (33.3). Band: 32.0 to 34.7.  MISS
+  "other" all closed: 21.3. "Other" all open: 28.0. Every unknown counted as open ("other", cover names, doubtful models): 30.5.  All miss.
+  September to November 2025: 23.8.  Miss.
+  Highest week (11 to 17 August 2025): 40.5. Seven weeks, from 14 July to 31 August, are at or above 32.0.
+Wrong variants in the band: none (free models left out 21.4; whole window 25.6; share of models 48.6; first four weeks 25.0; "other" closed 21.3; "other" open 28.0).
+  So the project's stricter rule for a match is not needed: the number fails the wider band. It also fails the looser reading of "one-third" (29.2 to 36.7).
+
+INPUTS
+Two separate downloads of the counts for 2025 (26 November and 4 December 2026): 18,513 lines each, all identical.  PASS
+Model list: 213 models, none unassigned; every repository named is in the maker's list; no conflict in the 73 models that the platform's own catalogue covers.  PASS
+Made-up counts with known shares: all six tests passed (test/RESULT.txt).  PASS
+
+SIDE CHECKS (not deciding)
+Curve of Figure 1, last four weeks: 22.85 percent, ours 22.84.  Within 4 percent, BUT by chance: week by week the two differ (24.0 against 18.4 in the last week; 21.3 against 27.8 in the first of the four).
+Curve against ours, 44 weeks: median distance 4.6 points, correlation 0.77. With free models left out: 1.2 points, 0.97; Chinese models 0.4 points, 0.99.
+  So the figure very likely leaves free models out, which the paper does not say. With free models out, our last four weeks are 21.4 against 22.85, 6.3 percent below.
+Averages printed beside the figure, whole window (ours from 6 January 2025, "other" left out / in the total):
+  Chinese open-weight 16.2 / 15.4 against 13.0.  Miss. With the nine missing weeks taken from the drawn curve: 14.0 / 13.3 (13.3 is within 4 percent).
+  Other open-weight 9.4 / 8.9 against 13.7.  Miss.
+  Other closed 74.3 / 70.5 against 70.  Miss / within 4 percent.
+  The drawn curve's own averages are 9.0 and 12.5, so the printed averages do not come from the drawn curve either.
+Highest week, Chinese open-weight: 33.0 against "nearly 30 percent" in the text and about 22 in the drawn curve (by eye, a dashed line covers the peak).
+Table 1 (trillions of tokens, ours from January and among the 50 largest only, so expected below): DeepSeek 14.02 against 14.37, Qwen 4.55 / 5.59, Meta 3.14 / 3.96, Mistral 2.46 / 2.92, MoonshotAI 0.80 / 0.92: below, as expected.
+  ABOVE, not expected: OpenAI 1.73 / 1.65, MiniMax 1.39 / 1.26, TNG 1.14 / 1.13, Google 1.15 / 0.82, Z.AI 2.02 / 1.18.  FAIL. Not explained. OpenAI and MiniMax would fit a table closed on about 25 November 2025; Google and Z.AI do not.
+
+LEVEL BY THE RULE: 5 of 7 (the chain runs, the main output does not match).
+
+ADDED BY THE SECOND CHECK, 23 December 2026 (not deciding; no line above was changed)
+Everything run again in a separate copy: all outputs identical. Main number from the other copy of the counts, separate code: 22.8.  PASS
+25 models drawn at random (seed 3848): 12 open-weight, public weight files found for each; 13 closed, no public weights listed.  PASS
+Order of work: hashes, file times and the session record agree. No share by class was computed before the list and the rule were fixed.  PASS
+Figure 2 of the paper (page 6), read from the image by code/05_figure2.py:
+  one pixel is 0.0081 trillion tokens
+  weeks compared 47 ; weekly total, difference: median 0.24 percent, largest 4.40; the two weeks with a missing day: 12.5, 14.1
+  open-weight share, difference: median 1.02 points, largest 2.49, correlation 0.987
+  weeks in which the figure's share lies between our two bounds (a pixel allowed): 47 of 47
+  last four weeks: figure 2 0.2309, ours 0.2285, bounds 0.2131 and 0.2804
+  September to November: figure 2 0.2468, ours 0.2377
+  weeks at or above one-third in figure 2: 2025-07-14, 2025-07-21, 2025-07-28, 2025-08-04, 2025-08-11, 2025-08-18, 2025-08-25 ; highest 0.420; highest Chinese share 0.298
+  mean of the 56 full weeks: Chinese 0.135, other open-weight 0.123
+  tokens of 'other', 1 January to 30 November 2025: 5.7 percent of all
+  GLM 4.6: 0.89 trillion, rank 10 of the open-weight models; Z.AI 2.02 with it, 1.14 without it
+  GLM 4.6 open: share of 'other' that would have to be open-weight to give figure 2, October and November: 0.17 to 0.40; our main number would be 0.2284
+  GLM 4.6 closed: share of 'other' that would have to be open-weight to give figure 2, October and November: 0.46 to 0.62; our main number would be 0.2099
+  the same for August and September, before GLM 4.6: 0.55 to 0.63
+  So the counts are the paper's quantity (all tokens, prompt plus completion, free models in) and "other" completes the total.
+Table 1, the five makers above the printed total: no line counted twice (one line per day and model), free and paid versions are separate lines, totals match Figure 2.
+  Z.AI: likely GLM 4.6 is not in the paper's open-weight group (three indirect signs: Table 1, the names in Figure 3, Figure 2 from October).
+  OpenAI, MiniMax, TNG: a table closed before the end of November would fit; not shown. Google: unexplained.
+Level by the rule: unchanged, 5 of 7.
