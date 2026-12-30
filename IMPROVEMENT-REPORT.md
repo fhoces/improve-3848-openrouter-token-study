@@ -5,8 +5,8 @@
 | Study | State of AI: An Empirical 100 Trillion Token Study with OpenRouter |
 | Authors | Malika Aubakirova, Alex Atallah, Chris Clark, Justin Summerville and Anjney Midha, 2026 |
 | Version used | arXiv 2601.10088, version 1, 15 January 2026, https://arxiv.org/abs/2601.10088 |
-| Census score before | 3 of 7: code and data not published |
-| Census score after | 5 of 7: the code runs on public counts and does not give the published number; marks "our code", "stand-in data" |
+| Census score before | 2 of 6: code and data not published |
+| Census score after | 4 of 6: the code runs on public counts and does not give the published number; marks "our code", "stand-in data" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol; checked by a second agent |
 | Cost | 5.17 dollars at API list prices: 2.94 for the searches, the code and its checks and 2.23 for the second check and this repository |
